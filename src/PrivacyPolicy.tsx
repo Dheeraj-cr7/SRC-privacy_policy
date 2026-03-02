@@ -7,7 +7,6 @@ import "./PrivacyPolicy.css";
  */
 const PrivacyPolicy: React.FC = () => {
   const [activeSection, setActiveSection] = useState("intro");
-  const EMAIL_ADDRESS = "srconstructiondeveloper@gmail.com";
   const sections = [
     { id: "introduction", title: "Introduction" },
     { id: "personal-data", title: "Data Collection" },
