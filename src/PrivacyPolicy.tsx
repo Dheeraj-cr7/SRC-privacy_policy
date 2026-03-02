@@ -10,8 +10,8 @@ const PrivacyPolicy: React.FC = () => {
   const sections = [
     { id: "introduction", title: "Introduction" },
     { id: "personal-data", title: "Data Collection" },
-    { id: "meta-integrations", title: "Meta Integrations" },
-    { id: "data-deletion", title: "Data Deletion" },
+    // { id: "meta-integrations", title: "Meta Integrations" },
+    // { id: "data-deletion", title: "Data Deletion" },
     { id: "data-usage", title: "How We Use Data" },
     { id: "security-measures", title: "Security & Access" },
     { id: "disclosure-policy", title: "Disclosure" },
