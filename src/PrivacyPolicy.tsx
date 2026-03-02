@@ -7,7 +7,7 @@ import "./PrivacyPolicy.css";
  */
 const PrivacyPolicy: React.FC = () => {
   const [activeSection, setActiveSection] = useState("intro");
-
+  const EMAIL_ADDRESS = "srconstructiondeveloper@gmail.com";
   const sections = [
     { id: "introduction", title: "Introduction" },
     { id: "personal-data", title: "Data Collection" },
@@ -45,13 +45,6 @@ const PrivacyPolicy: React.FC = () => {
   const IconWrapper = ({ children }: { children: React.ReactNode }) => (
     <div className="pp-icon-container">{children}</div>
   );
-
-  const today = new Date();
-  const formattedDate = today.toLocaleDateString("en-US", {
-    month: "long",
-    day: "numeric",
-    year: "numeric",
-  });
 
   return (
     <div className="pp-page-wrapper">
@@ -106,7 +99,7 @@ const PrivacyPolicy: React.FC = () => {
             href="mailto:srconstructiondeveloper01@gmail.com"
             className="pp-assistance-link"
           >
-            srconstructiondeveloper01.com
+            srconstructiondeveloper01@gmail.com
           </a>
         </div>
       </aside>
@@ -115,9 +108,7 @@ const PrivacyPolicy: React.FC = () => {
       <main className="pp-main-content">
         <header className="pp-header">
           <h1>Privacy Policy</h1>
-          <p className="pp-last-updated">
-            Effective Date: {formattedDate} | Updated: Today
-          </p>
+          <p className="pp-last-updated">Effective Date: February 23, 2026</p>
         </header>
 
         {/* 1. Introduction */}
@@ -171,33 +162,42 @@ const PrivacyPolicy: React.FC = () => {
                 <polyline points="10 9 9 9 8 9" />
               </svg>
             </IconWrapper>
-            Types of Data We Collect
+            Data That We Collect
           </h2>
           <div className="pp-text-block">
             <p>
-              We may collect the following personal and sensitive data from you:
+              When you create an account and use the SR Construction app, we
+              collect certain personal information necessary for operating the
+              platform. This includes:
             </p>
             <ul className="pp-list">
-              <li>Name and job title</li>
               <li>
-                Professional address and contact information (email, phone)
+                <strong>Account Information</strong> — We collect your full
+                name, email address, and phone number when you register on the
+                platform. These details are used to create and manage your
+                account, enable secure login, and allow authorized
+                administrators to identify and communicate with team members.
+                Your password is encrypted and stored securely using
+                industry-standard hashing algorithms — we never store or have
+                access to your plain-text password.
               </li>
-              <li>Account credentials (passwords)</li>
-              <li>Date of Birth and Gender (for identity verification)</li>
-              <li>Employee details (Name, Phone number, Job Title)</li>
-              <li>
-                Financial information (bank account or payment instrument
-                details)
-              </li>
-              <li>Internet Protocol (IP) address</li>
-              <li>Identification code of your communication device</li>
-              <li>Site data, including project photos and location logs</li>
             </ul>
+            <p>
+              <strong>Note:</strong> SR Construction is an{" "}
+              <strong>in-house application</strong> built exclusively for
+              internal use within the organization. The user base is limited and
+              consists entirely of known, verified employees and authorized
+              personnel. All user accounts are created and managed by designated
+              administrators, ensuring that the information collected is
+              confirmed, genuine, and belongs to identified members of the team.
+              As a result, the platform does not collect data from the general
+              public or unknown third parties.
+            </p>
           </div>
         </section>
 
         {/* 3. Meta Integration */}
-        <section id="meta-integrations" className="pp-section">
+        {/* <section id="meta-integrations" className="pp-section">
           <h2 className="pp-section-title">
             <IconWrapper>
               <svg viewBox="0 0 24 24" fill="currentColor">
@@ -224,10 +224,10 @@ const PrivacyPolicy: React.FC = () => {
               not sell or share Meta-derived data with third parties.
             </p>
           </div>
-        </section>
+        </section> */}
 
         {/* 4. Data Deletion */}
-        <section id="data-deletion" className="pp-section">
+        {/* <section id="data-deletion" className="pp-section">
           <h2 className="pp-section-title">
             <IconWrapper>
               <svg
@@ -264,7 +264,7 @@ const PrivacyPolicy: React.FC = () => {
               </p>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* 5. How We Use Data */}
         <section id="data-usage" className="pp-section">
@@ -283,19 +283,36 @@ const PrivacyPolicy: React.FC = () => {
             How We Use Your Information
           </h2>
           <div className="pp-text-block">
-            <p>We use the information obtained from you to:</p>
+            <p>
+              We use the data collected through the SR Construction app for the
+              following purposes:
+            </p>
             <ul className="pp-list">
-              <li>Process your requests and inquiries</li>
-              <li>Support products or services you have obtained</li>
-              <li>Internal record keeping and product improvement</li>
               <li>
-                Conduct data analysis to improve site safety and efficiency
+                <strong>Authentication & Access Control</strong> — Your email
+                and password are used to securely log you in. Your role
+                determines what features and data you can access within the app.
               </li>
               <li>
-                Protect the integrity of our platform and investigate suspected
-                fraud
+                <strong>Project & Task Management</strong> — Project details,
+                tasks, and subtasks are used to organize, assign, and track
+                construction activities across your team.
               </li>
-              <li>Implement information security practices and forensics</li>
+              <li>
+                <strong>Progress Tracking</strong> — Site photos and subtask
+                updates are used to document and monitor construction progress
+                on the ground.
+              </li>
+              <li>
+                <strong>Team Coordination</strong> — Contact details and role
+                assignments help connect site engineers, office staff, and
+                admins for efficient project collaboration.
+              </li>
+              <li>
+                <strong>Platform Security</strong> — We use your data to protect
+                the integrity of the platform, prevent unauthorized access, and
+                investigate any suspicious activity.
+              </li>
             </ul>
           </div>
         </section>
@@ -369,10 +386,26 @@ const PrivacyPolicy: React.FC = () => {
           </h2>
           <div className="pp-text-block">
             <p>
-              Our Service may contain links to third-party sites. We cannot
-              accept responsibility for the conduct of these companies. We
-              advise you to examine their individual privacy policies before
-              disclosing information.
+              The SR Construction app integrates with{" "}
+              <strong>Google Maps</strong> to provide location-based features
+              such as viewing project site locations and navigating to
+              construction sites. When you interact with Google Maps within our
+              app, your usage is subject to Google's own privacy policy and
+              terms of service.
+            </p>
+            <p>
+              We do not control how Google collects or processes your data
+              through its Maps service. We recommend reviewing{" "}
+              <a
+                href="https://policies.google.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: "var(--pp-accent)" }}
+              >
+                Google's Privacy Policy
+              </a>{" "}
+              to understand how your information may be handled when using map
+              features within our app.
             </p>
           </div>
         </section>
@@ -436,14 +469,14 @@ const PrivacyPolicy: React.FC = () => {
               href="mailto:srconstructiondeveloper01@gmail.com"
               className="pp-assistance-link"
             >
-              srconstructiondeveloper01.com
+              srconstructiondeveloper01@gmail.com
             </a>
           </div>
         </div>
 
         <footer className="pp-footer">
           <p>
-            &copy; {today.getFullYear()} SR Construction Co. All rights
+            &copy; {new Date().getFullYear()} SR Construction Co. All rights
             reserved.
           </p>
         </footer>
