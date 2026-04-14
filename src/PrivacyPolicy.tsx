@@ -171,14 +171,31 @@ const PrivacyPolicy: React.FC = () => {
             </p>
             <ul className="pp-list">
               <li>
-                <strong>Account Information</strong> — We collect your full
-                name, email address, and phone number when you register on the
-                platform. These details are used to create and manage your
-                account, enable secure login, and allow authorized
-                administrators to identify and communicate with team members.
-                Your password is encrypted and stored securely using
-                industry-standard hashing algorithms — we never store or have
-                access to your plain-text password.
+                <strong>Account Information</strong> — Each user account on
+                the SR Construction platform is created and provisioned
+                directly by an authorized administrator. The information
+                collected at account creation includes the user's full name,
+                email address, and phone number. These details are provided by
+                the organization and are used to set up the account, enable
+                secure login, and allow administrators to identify and
+                communicate with team members. Passwords are assigned or set
+                during onboarding and are encrypted using industry-standard
+                hashing algorithms — we never store or have access to
+                plain-text passwords.
+              </li>
+              <li>
+                <strong>Location Data</strong> — The SR Construction app
+                accesses your device's location to support construction site
+                management features. Location data is used to display project
+                site positions on an integrated Google Maps view, help site
+                engineers and admins navigate to active construction locations,
+                and provide context for on-site task and subtask activities.
+                Location access is requested both while you are actively using
+                the app and in the background. We do not
+                store precise location coordinates on our servers — location
+                information is used in real time solely to power the mapping
+                features within the application and is not shared with any
+                third parties.
               </li>
             </ul>
             <p>
